@@ -1,0 +1,42 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Spring Boot
+spring-boot-starter/
+*.log
+
+# Maven wrapper (optional)
+.mvn/wrapper/maven-wrapper.jar
+
+# Environment variables
+.env
+.env.local
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+
+# Other
+*.bak
+*~
